@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalender</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="topbar">
+    <label for="yearSelect">Jahr:</label>
+    <select id="yearSelect"></select>
+    <button id="resetBtn">Aktuelles Jahr</button>
+  </div>
+  <button id="toggleTopbar" class="topbar-toggle">Topbar anzeigen/ausblenden</button>
+
+  <h1 id="calendarTitle">Kalender für <span id="yearDisplay"></span></h1>
+  <p style="text-align: center; font-style: italic; color: #555;">Klicke auf einen Feiertag, um den Namen anzuzeigen</p>
+
+  <div id="calendar"></div>
+
+<!-- Popup-Fenster zur Anzeige des Feiertagsnamens -->
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <span id="popup-close">&times;</span>
+      <p id="popup-text"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+<!-- Schwebender Button zum Zurücksetzen des Kalenders -->
+<button id="fab-reset" class="fab" title="Zurück zum aktuellen Jahr">⟳</button>
+
+</body>
+</html>
